@@ -135,7 +135,6 @@ ner-project/
 │   └── role-b-crf-final.zip       B 的最终 CRF 交付包
 └── report/
     ├── report_draft.md            整合报告初稿（A 合稿）
-    ├── contributions.md           贡献表模板（待全员确认）
     ├── role_b.md                  B 的英文报告
     └── role_c.md                  C 的英文报告
 ```
@@ -149,8 +148,6 @@ ner-project/
 | A（数据与集成） | 数据、共享抽样、BIO 解码、统一评估、预测入口、结果整合与合稿 | `data.py` `spans.py` `evaluate.py` `predict.py`、`metrics.csv`、`error_cases.csv`、`report_draft.md` |
 | B（CRF 与分析） | CRF 特征与训练（E1/E3）、错例分析 | `train_crf.py` `ner_common.py`、CRF 模型与预测、CRF 报告章节 |
 | C（BERT 与复现） | 子词对齐、BERT 微调（E2/E4）、训练环境 | `train_bert.ipynb`、BERT 预测、manifest 与复现说明 |
-
-贡献占比表见报告 Appendix A（待全员确认姓名、学号与占比）。
 
 ### 6.1 组员交付物与补充实验
 

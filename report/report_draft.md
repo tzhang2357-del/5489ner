@@ -196,17 +196,7 @@ BERT dominates CRF in both data budgets (+10.52 / +13.54 F1), and the advantage 
 - `eriktks/conll2003` dataset card. https://huggingface.co/datasets/eriktks/conll2003
 - `seqeval` library. https://pypi.org/project/seqeval/
 
-## Appendix A — Contributions
-
-| Member | Student ID | Share | Work and verifiable outputs |
-|---|---|---:|---|
-| WANG Chengru (A) | 60254685 | 33% | Data download and quality checks, shared 10% subset management, data-exploration figures, BIO decoder, unified evaluator (all four experiments re-scored independently), prediction entry and demo, metrics/error-case integration, report consolidation and figures |
-| ZHANG Tongwei (B) | 61091750 | 34% | CRF features and training (E1/E3), doc-grouped cross-validation, feature ablation, SVD+k-means word clusters, 10%-draw robustness analysis, CRF error profile and report sections |
-| Xu Shenghao (C) | 61115726 | 33% | BERT fine-tuning and subword alignment (E2/E4), training manifests and logs, BERT model release (`bert-v1`) and reproduction notes, BERT report sections |
-
-Shares sum to 100%.
-
-## Appendix B — Artifact index
+## Appendix A — Artifact index
 
 | Artifact | Path |
 |---|---|
