@@ -53,6 +53,8 @@ for split in ['train', 'validation', 'test']:
 > 注意：`hf-mirror.com` 目前会 308 重定向回 huggingface.co，若直连失败可改用
 > `hf-api.gitee.com` 镜像直接下载 Parquet。
 
+**预处理与放置位置**：数据无需额外预处理——Parquet 文件已包含预分词（`tokens`）与 IOB2 标注（`ner_tags`）。三个文件必须按上表文件名放入 `data/raw/`（`src/data.py` 会优先从此目录读取，缺失时回退查找 `data/`）。10% 低资源实验的共享子集 ID 已随仓库提供（`data/train_10pct_ids.shared.json`，1,404 句，seed 42）；如需重新抽样可运行 `python src/data.py subset --seed 42 --frac 0.10`（写入 `data/train_10pct_ids.json`），再用 `python src/data.py check` 验证分布。详细步骤见下方「快速开始」。
+
 ---
 
 ## 3. 环境安装
